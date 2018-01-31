@@ -1,9 +1,4 @@
-Welcome to the OoBleck wiki!
-
-Short note for now:
-We'll be using `limax` for converting troupe names into URL-able "usernames".
-
-Read up here: https://github.com/lovell/limax
+Welcome 2 my homepage
 
 Each act will have a GUID as a "key" to edit, e.g.
 app.oobfest.com/channel-2/fe2e13b0-4a31-46cd-824e-4851fa94c21a
