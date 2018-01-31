@@ -7,3 +7,4 @@ app.oobfest.com/channel-2/fe2e13b0-4a31-46cd-824e-4851fa94c21a
 * `express-rate-limit`, reverse proxying and [more](https://expressjs.com/en/advanced/best-practice-performance.html)!
 * `express-session` to use better storage
 * Heroku Private Space? https://devcenter.heroku.com/articles/private-spaces
+* Better handling of errors / app crashing
