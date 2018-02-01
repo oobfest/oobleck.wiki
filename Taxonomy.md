@@ -1,10 +1,10 @@
 # Taxonomy
 
-There is an annual **festival**.
-The festival is composed of multiple **shows**.
-Each show has an associated **location** and **acts**.
-Each **act** can have one or more **performances**, which are associated with **shows**. 
-Each show has a number of **tickets** bought thru PayPal or by reserving with **passes**. 
+There is an annual **festival**.  
+The festival is composed of multiple **shows**.  
+Each show has an associated **location** and **acts**.  
+Each **act** can have one or more **performances**, which are associated with **shows**.  
+Each show has a number of **tickets** bought thru PayPal or by reserving with **passes**.  
 All acts are either approved **submissions** or added directly as acts (such as the case with headliners) 
 
 ## Collections
