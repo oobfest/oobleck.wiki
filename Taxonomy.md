@@ -9,7 +9,7 @@ All acts are either approved **submissions** or added directly as acts (such as 
 
 ## Collections
 - [Submissions](#submissions)
-- Acts
+- [Acts](#acts)
 - Shows
 - Passes
 ### Submissions
