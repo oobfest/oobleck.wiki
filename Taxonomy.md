@@ -8,7 +8,7 @@ Each show has a number of **tickets** bought thru PayPal or by reserving with **
 All acts are either approved **submissions** or added directly as acts (such as the case with headliners) 
 
 ## Collections
-- Submissions
+- [Submissions](#submissions)
 - Acts
 - Shows
 - Passes
