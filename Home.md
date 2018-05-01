@@ -5,7 +5,5 @@ app.oobfest.com/channel-2/fe2e13b0-4a31-46cd-824e-4851fa94c21a
 
 ## Todo
 * `express-rate-limit`, reverse proxying and [more](https://expressjs.com/en/advanced/best-practice-performance.html)!
-* `express-session` to use better storage
 * Heroku Private Space? https://devcenter.heroku.com/articles/private-spaces
-* Better handling of errors / app crashing
-* Force HTTPS (for login page, when in production): https://stackoverflow.com/a/36316721/2288350
+* Esoteric cycle dependency issue https://twitter.com/getify/status/991427888359596032
